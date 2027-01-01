@@ -1,8 +1,8 @@
 {
     "Enabled": true,
-    "Version": "1.50",
+    "Version": "1.51",
     "Title": "脚本公告",
-    "Content": "欢迎使用脚本！\n\n12月31号有更新内容",
+    "Content": "欢迎使用脚本！\n\n1月1号有更新内容",
     "RepeatEnabled": false,
     "IntervalDays": 3
 }
