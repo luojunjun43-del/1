@@ -1,8 +1,13 @@
 {
 "Name":"qaz养的薛定谔猫",
-"latest":"1.51",
+"latest":"1.52",
 "image":"rbxassetid://110894661877090",
 "updates":[
+{
+"date":"2027/1/2",
+"version":"1.52",
+"content":"*脚本\n🟢新增恶魔学\n🟢新增灾难\n🟢新增最后一班列车"
+},
 {
 "date":"2027/1/1",
 "version":"1.51",
